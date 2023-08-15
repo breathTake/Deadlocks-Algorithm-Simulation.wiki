@@ -1,6 +1,6 @@
-# Deadlocks-Algorithm-Simulation - Home
+#Deadlocks-Algorithm-Simulation - The ☠️🔒 Prevention Simulation Software
 
-Welcome to the "Home" page of the **[Deadlocks-Algorithm-Simulation]** project!
+This Software is a C++ and Qt based university project which goal it is to visually understand the phenomenon of "deadlocks" in operating systems and to learn about algorithms for preventing them.
 
 ## Overview
 All the processes in a system require some resources such as central processing unit(CPU), file storage, input/output devices, etc to execute it.
