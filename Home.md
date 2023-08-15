@@ -13,7 +13,7 @@ Once the execution is finished, the process releases the resource it was holding
 
 - [Overview](#overview)
 - [Installation](#installation)
-- [Usage](#usage)
+- [User Manual](#User Manual)
 - [Architecture](#architecture)
 - [Functionality](#functionality)
 - [Contributions](#contributions)
@@ -25,11 +25,11 @@ In this section, you'll find instructions for installing the **[Deadlocks-Algori
 
 [Continue to Installation Guide](installation)
 
-## Usage
+## User Manual
 
 Learn how to use **[Deadlocks-Algorithm-Simulation]** to [solve the problem or utilize the project's features]. Step-by-step instructions and examples are provided to help you get started.
 
-[Continue to Usage Guide](usage)
+[Continue to User Manual](User Manual)
 
 ## Architecture
 
