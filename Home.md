@@ -12,9 +12,9 @@ Once the execution is finished, the process releases the resource it was holding
 ## Table of Contents
 
 - [Overview](#overview)
-- [Installation](installation.md)
-- [Usage](usage.md)
-- [Architecture](architecture.md)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Architecture](#architecture)
 - [Functionality](functionality.md)
 - [Contributions](contributions.md)
 - [Contact](contact.md)
