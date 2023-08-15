@@ -13,7 +13,7 @@ Once the execution is finished, the process releases the resource it was holding
 
 - [Overview](#overview)
 - [Installation](#installation)
-- [User Manual](#User Manual)
+- [User Manual](#User-Manual)
 - [Architecture](#architecture)
 - [Functionality](#functionality)
 - [Contributions](#contributions)
