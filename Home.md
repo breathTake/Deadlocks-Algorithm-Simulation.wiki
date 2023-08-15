@@ -29,7 +29,7 @@ In this section, you'll find instructions for installing the **[Deadlocks-Algori
 
 Learn how to use **[Deadlocks-Algorithm-Simulation]** to [solve the problem or utilize the project's features]. Step-by-step instructions and examples are provided to help you get started.
 
-[Continue to User Manual](User Manual)
+[Continue to User Manual](user-manual)
 
 ## Architecture
 
