@@ -12,7 +12,7 @@ Once the execution is finished, the process releases the resource it was holding
 ## Table of Contents
 
 - [Overview](#overview)
-- [Installation](#installation)
+- [Getting Started](#getting_started)
 - [User Manual](#user-manual)
 - [Architecture](#architecture)
 - [Functionality](#functionality)
