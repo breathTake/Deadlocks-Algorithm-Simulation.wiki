@@ -12,18 +12,18 @@ Once the execution is finished, the process releases the resource it was holding
 ## Table of Contents
 
 - [Overview](#overview)
-- [Getting Started](#getting_started)
+- [Getting Started](#getting-started)
 - [User Manual](#user-manual)
 - [Architecture](#architecture)
 - [Functionality](#functionality)
 - [Contributions](#contributions)
 - [Contact](#contact)
 
-## Installation
+## Getting Started
 
-In this section, you'll find instructions for installing the **[Deadlocks-Algorithm-Simulation]** project on your system. The steps may vary depending on the platform, so we recommend following the appropriate guide for your operating system.
+In this section, you'll find instructions for installing the **[Deadlocks-Algorithm-Simulation]** project on your system and how you can contribute to the project.
 
-[Continue to Installation Guide](installation)
+[Continue to Getting Started Guide](getting-started)
 
 ## User Manual
 
