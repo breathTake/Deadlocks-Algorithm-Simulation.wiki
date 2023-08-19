@@ -1,4 +1,6 @@
-# Home
+# Information
+
+- [Home](home)
 
 - [Overview](overview)
 
