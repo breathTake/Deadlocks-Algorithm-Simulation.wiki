@@ -1,4 +1,4 @@
-#Deadlocks-Algorithm-Simulation - The ☠️🔒 Prevention Simulation Software
+# Deadlocks-Algorithm-Simulation - The ☠️🔒 Prevention Simulation Software
 
 This Software is a C++ and Qt based university project which goal it is to visually understand the phenomenon of "deadlocks" in operating systems and to learn about algorithms for preventing them.
 
