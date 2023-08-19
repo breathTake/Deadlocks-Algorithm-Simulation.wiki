@@ -15,7 +15,6 @@ Once the execution is finished, the process releases the resource it was holding
 - [Getting Started](#getting-started)
 - [User Manual](#user-manual)
 - [Architecture](#architecture)
-- [Functionality](#functionality)
 - [Contributions](#contributions)
 - [Contact](#contact)
 
@@ -36,12 +35,6 @@ Learn how to use **[Deadlocks-Algorithm-Simulation]** to understand how the diff
 This section provides an in-depth explanation of the architecture of **[Deadlocks-Algorithm-Simulation]**. Discover how the various components of the project interact and the technologies powering them.
 
 [Continue to Architecture Description](architecture)
-
-## Functionality
-
-Understand how **[Deadlocks-Algorithm-Simulation]** functions in detail. Learn about the code's workings, the algorithms or techniques used, and how the different modules collaborate to achieve the desired outcomes.
-
-[Continue to Functionality Description](functionality)
 
 ## Contributions
 
