@@ -2,7 +2,7 @@
 
 If you want to contact us you can do this by sending us a message on LinkedIn
 
-[Jona Tregel](https://www.linkedin.com/in/jona-tregel-5535a2232/)
+[Jona Tregel](https://www.linkedin.com/in/jonatregel)
 
 [Tim Liesegang]
 
