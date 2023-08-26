@@ -42,7 +42,7 @@ Now, let's explore the user interface components that facilitate interaction wit
 
 ### CQDialog, CEndDialog, CStartDialog
 
-These dialog classes collectively create an intuitive user interface for our simulation application. **CStartDialog** is the initial menu where users select the algorithm and resource count for the simulation. **CEndDialog** represents the end of the simulation, and **CQDialog** provides common functionalities for dialog management.
+These dialogue classes collectively create an intuitive user interface for our simulation application. **CStartDialog** is the initial menu where users select the algorithm and resource count for the simulation. **CEndDialog** represents the end of the simulation, and **CQDialog** provides common functionalities for dialogue management.
 
 ### CQMainWindow
 
@@ -54,7 +54,7 @@ These classes form the core of our simulation process:
 
 ### CQObject
 
-The **CQObject** class is the base class that facilitates communication between objects in our project. It enables signals and slots mechanism for efficient interaction.
+The **CQObject** class is the base class that facilitates communication between objects in our project. It enables signals and slot mechanisms for efficient interaction.
 
 ### CProcessWorker
 
