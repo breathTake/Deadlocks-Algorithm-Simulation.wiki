@@ -1,11 +1,11 @@
 # Deadlocks-Algorithm-Simulation - The ☠️🔒 Prevention Simulation Software
 
-This Software is a C++ and Qt based university project which goal it is to visually understand the phenomenon of "deadlocks" in operating systems and to learn about algorithms for preventing them.
+This Software is a C++ and Qt-based university project with the goal of visually understanding the phenomenon of "deadlocks" in operating systems and learning about algorithms for preventing them.
 
 ## Overview
-All the processes in a system require some resources such as central processing unit(CPU), file storage, input/output devices, etc to execute it.
+All the processes in a system require some resources such as a central processing unit(CPU), file storage, input/output devices, etc to execute it.
 
-Once the execution is finished, the process releases the resource it was holding. However, when many processes run on a system they also compete for these resources they require for execution. This may arise a deadlock situation...
+Once the execution is finished, the process releases the resource it was holding. However, when many processes run on a system they also compete for these resources they require for execution. This may cause a deadlock situation...
 
 [Continue to complete Overview](overview)
 
