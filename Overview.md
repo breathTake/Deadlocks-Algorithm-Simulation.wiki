@@ -1,6 +1,6 @@
-All the processes in a system require some resources such as central processing unit(CPU), file storage, input/output devices, etc to execute it.
+Many system processes require resources to fulfil tasks like for example accessing file storage, input/output devices and other resources to execute.
 
-Once the execution is finished, the process releases the resource it was holding. However, when many processes run on a system they also compete for these resources they require for execution. This may arise a deadlock situation.
+Once the execution is finished, the process releases the resource it was holding. However, when many processes run on a system they also compete for the resources they require for execution. This may cause a deadlock situation.
 
 A deadlock is a situation in which more than one process is blocked because it is holding a resource and also requires some resource that is acquired by some other process. Therefore, none of the processes gets executed.
 
