@@ -14,6 +14,7 @@ Once the execution is finished, the process releases the resource it was holding
 - [Overview](#overview)
 - [Getting Started](#getting-started)
 - [User Manual](#user-manual)
+- [Simulation Overview](simulation-overview)
 - [Architecture](#architecture)
 - [Contributions](#contributions)
 - [Contact](#contact)
