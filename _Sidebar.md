@@ -8,6 +8,8 @@
 
 - [User Manual](user-manual)
 
+- [Simulation Overview](simulation-overview)
+
 - [Architecture](architecture)
 
 - [Contributions](contributions)
