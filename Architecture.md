@@ -16,10 +16,6 @@ Here, we have a collection of classes that implement different deadlock avoidanc
 
 The **CBankiersAlgorithm** class implements the Banker's Algorithm, a well-known method for deadlock avoidance. This algorithm dynamically allocates resources to processes while ensuring the system's safety, preventing deadlocks from occurring.
 
-### CCarefulResourceDistribution
-
-The **CCarefulResourceDistribution** class embodies the Careful Resource Distribution Algorithm. This algorithm focuses on distributing resources wisely among processes to mitigate the chances of resource depletion and deadlock formation.
-
 ### CEliminateCircularWait
 
 The **CEliminateCircularWait** class presents an algorithm designed to eliminate the Circular Wait condition, a critical factor in deadlock scenarios. It ensures that resource requests are made in a structured manner to break the circular waiting pattern.
