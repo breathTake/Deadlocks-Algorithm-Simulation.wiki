@@ -10,7 +10,7 @@
 
 - [Simulation Overview](simulation-overview)
 
-- [Architecture](architecture)
+- [Documentation](documentation)
 
 - [Contributions](contributions)
 
