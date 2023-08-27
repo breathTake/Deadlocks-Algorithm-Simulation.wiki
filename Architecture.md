@@ -4,6 +4,10 @@ This section provides an in-depth explanation of the architecture of [Deadlocks-
 
 Welcome to the project's structure overview. In this section, we'll delve into the different components and classes that make up the **[Project Name]** project. Each component plays a crucial role in achieving our project's objectives, and understanding their relationships will provide a comprehensive view of the entire system.
 
+We made it easy for you to track the documentation with doxygen.
+
+[doxygen-documentation](https://github.com/breathTake/Deadlocks-Algorithm-Simulation/blob/main/doxygen-documentation.pdf)
+
 
 
 
