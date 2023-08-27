@@ -13,7 +13,7 @@ Many system processes require resources to fulfil tasks like for example accessi
 - [Getting Started](#getting-started)
 - [User Manual](#user-manual)
 - [Simulation Overview](simulation-overview)
-- [Architecture](#architecture)
+- [Documentation](#documentation)
 - [Contributions](#contributions)
 - [Contact](#contact)
 
@@ -29,7 +29,7 @@ Learn how to use **[Deadlocks-Algorithm-Simulation]** to understand how the diff
 
 [Continue to User Manual](user-manual)
 
-## Architecture
+## Documentation
 
 This section provides an in-depth explanation of the architecture of **[Deadlocks-Algorithm-Simulation]**. Discover how the various components and [algorithms](algorithms) of the project interact and the technologies powering them.
 
